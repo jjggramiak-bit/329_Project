@@ -1,0 +1,224 @@
+{
+  "best_model": {
+    "model": "Word-2-gram",
+    "family": "word_ngram",
+    "n": 2,
+    "samples": 250,
+    "accuracy": 0.2,
+    "avg_edit_distance": 3.68,
+    "avg_normalized_edit_distance": 0.7667,
+    "syntax_compliance_rate": 1.0
+  },
+  "results": [
+    {
+      "model": "Letter-1-gram",
+      "family": "letter_ngram",
+      "n": 1,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 8.976,
+      "avg_normalized_edit_distance": 0.9416,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-2-gram",
+      "family": "letter_ngram",
+      "n": 2,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 7.06,
+      "avg_normalized_edit_distance": 0.9701,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-3-gram",
+      "family": "letter_ngram",
+      "n": 3,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.596,
+      "avg_normalized_edit_distance": 0.9663,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-4-gram",
+      "family": "letter_ngram",
+      "n": 4,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.42,
+      "avg_normalized_edit_distance": 0.9649,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-5-gram",
+      "family": "letter_ngram",
+      "n": 5,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.42,
+      "avg_normalized_edit_distance": 0.9649,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-6-gram",
+      "family": "letter_ngram",
+      "n": 6,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.42,
+      "avg_normalized_edit_distance": 0.9649,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-7-gram",
+      "family": "letter_ngram",
+      "n": 7,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.14,
+      "avg_normalized_edit_distance": 0.9678,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-8-gram",
+      "family": "letter_ngram",
+      "n": 8,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.14,
+      "avg_normalized_edit_distance": 0.9678,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-9-gram",
+      "family": "letter_ngram",
+      "n": 9,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.14,
+      "avg_normalized_edit_distance": 0.9678,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Letter-10-gram",
+      "family": "letter_ngram",
+      "n": 10,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 5.14,
+      "avg_normalized_edit_distance": 0.9678,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-1-gram",
+      "family": "word_ngram",
+      "n": 1,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-2-gram",
+      "family": "word_ngram",
+      "n": 2,
+      "samples": 250,
+      "accuracy": 0.2,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.7667,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-3-gram",
+      "family": "word_ngram",
+      "n": 3,
+      "samples": 250,
+      "accuracy": 0.12,
+      "avg_edit_distance": 3.48,
+      "avg_normalized_edit_distance": 0.8499,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-4-gram",
+      "family": "word_ngram",
+      "n": 4,
+      "samples": 250,
+      "accuracy": 0.08,
+      "avg_edit_distance": 3.52,
+      "avg_normalized_edit_distance": 0.9013,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-5-gram",
+      "family": "word_ngram",
+      "n": 5,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.9527,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-6-gram",
+      "family": "word_ngram",
+      "n": 6,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-7-gram",
+      "family": "word_ngram",
+      "n": 7,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-8-gram",
+      "family": "word_ngram",
+      "n": 8,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-9-gram",
+      "family": "word_ngram",
+      "n": 9,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "Word-10-gram",
+      "family": "word_ngram",
+      "n": 10,
+      "samples": 250,
+      "accuracy": 0.04,
+      "avg_edit_distance": 3.68,
+      "avg_normalized_edit_distance": 0.96,
+      "syntax_compliance_rate": 1.0
+    },
+    {
+      "model": "AST-Context",
+      "family": "ast",
+      "n": null,
+      "samples": 250,
+      "accuracy": 0.0,
+      "avg_edit_distance": 8.44,
+      "avg_normalized_edit_distance": 0.9378,
+      "syntax_compliance_rate": 1.0
+    }
+  ]
+}

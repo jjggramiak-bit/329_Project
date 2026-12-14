@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p01_click",
+    "name": "Click",
+    "url": "https://github.com/pallets/click",
+    "description": "Composable command line interface toolkit for Python."
+  },
+  {
+    "id": "p02_requests",
+    "name": "Requests",
+    "url": "https://github.com/psf/requests",
+    "description": "Simple and elegant HTTP library for Python."
+  },
+  {
+    "id": "p03_flask",
+    "name": "Flask",
+    "url": "https://github.com/pallets/flask",
+    "description": "Lightweight WSGI web application framework."
+  },
+  {
+    "id": "p04_rich",
+    "name": "Rich",
+    "url": "https://github.com/Textualize/rich",
+    "description": "Python library for rich text and beautiful formatting in the terminal."
+  },
+  {
+    "id": "p05_httpx",
+    "name": "HTTPX",
+    "url": "https://github.com/encode/httpx",
+    "description": "Next-generation HTTP client for Python supporting sync and async."
+  },
+  {
+    "id": "p06_typer",
+    "name": "Typer",
+    "url": "https://github.com/fastapi/typer",
+    "description": "Library for building CLI applications based on Python type hints."
+  },
+  {
+    "id": "p07_pytest",
+    "name": "pytest",
+    "url": "https://github.com/pytest-dev/pytest",
+    "description": "Mature full-featured Python testing framework."
+  },
+  {
+    "id": "p08_pydantic",
+    "name": "Pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "description": "Data validation using Python type annotations."
+  },
+  {
+    "id": "p09_jinja",
+    "name": "Jinja",
+    "url": "https://github.com/pallets/jinja",
+    "description": "Modern and designer-friendly templating language for Python."
+  },
+  {
+    "id": "p10_tqdm",
+    "name": "tqdm",
+    "url": "https://github.com/tqdm/tqdm",
+    "description": "Fast, extensible progress bar for Python loops and iterables."
+  }
+]
